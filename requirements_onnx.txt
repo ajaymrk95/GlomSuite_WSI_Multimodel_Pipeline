@@ -1,0 +1,20 @@
+# ============================================================
+#  Glomeruli Extractor – ONNX Edition
+#  Minimal requirements (no PyTorch / HuggingFace needed)
+#
+#  Install with:
+#      pip install -r requirements_onnx.txt
+#
+#  For GPU acceleration replace onnxruntime with:
+#      onnxruntime-gpu
+# ============================================================
+
+onnxruntime>=1.16.0        # core inference engine (CPU)
+# onnxruntime-gpu>=1.16.0  # uncomment for GPU support
+
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=9.0.0
+tifffile>=2023.1.23        # TIFF/BigTIFF WSI support
+openslide-python>=1.4.0    # SVS/NDPI/SCN WSI support (recommended)
+scipy>=1.10.0              # binary_fill_holes for mask cleanup (optional but recommended)

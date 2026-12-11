@@ -1,0 +1,73 @@
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Model weights & checkpoints (host externally or via Git LFS)
+*.pth
+*.pt
+*.onnx
+*.h5
+*.keras
+*.tar
+*.tar.gz
+*.ckpt
+stardist_he_finetuned/
+stardist_he_60_20_20/
+
+# Large gigapixel images & datasets
+*.tiff
+*.tif
+*.svs
+*.ndpi
+*.geojson
+WSI_to_Test/
+glomdata_cellvit-hovernet/
+combined_test_set/
+TestHyper/
+test-MCD/
+
+# Nested third-party repositories (clone separately per README)
+CellViT/
+hover_net/
+
+# Generated outputs, reports & local screenshots
+final_result_report/
+extracted_rsults_segformer/
+guide_images/
+Screenshot*.png
+Doctor_User_Guide.*
+User_Guide.pdf
+hardware_benchmarking_citations.*
+
+# Classified / internal clinical scripts & benchmarks (do not commit)
+mahalanobis_benchmarks_cellvit.json
+classify_wsi_individual.py
+classify_wsi_individual_patient_meta.py
+mask_to_geojson.py
+extract_wsi_*.py
+stardist_finetune/
+assets/phase4_mahalanobis_ellipse.png
+assets/phase4_kde_distributions.png
+assets/accuracy_comparison.png
+assets/error_analysis.png
+assets/hardware_benchmark.jpg
+assets/qualitative_comparison.jpg
+
+# Local metadata / private files
+metadata-*.txt
+*.env
+.env*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.../
